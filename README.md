@@ -14,7 +14,7 @@
 
 🎓 Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) na USCS e Técnico em Redes de Computadores pelo SENAI, com formação complementar em Informática. Essa trajetória me proporcionou uma base sólida em infraestrutura, sistemas operacionais, redes e lógica de programação, unindo teoria e prática para compreender como a tecnologia opera de ponta a ponta.
 
-🚀 Atualmente, direciono meus estudos para a área de Data & Analytics, desenvolvendo projetos práticos e aprimorando minhas habilidades em Python, SQL, MySQL, Power BI e Excel. Minha base em redes complementa esse caminho ao me ajudar a entender a origem dos dados, seu tráfego e a estrutura por trás dos sistemas, enquanto busco evoluir continuamente e transformar desafios técnicos em aprendizado e crescimento profissional.
+🚀 Atualmente, direciono meus estudos para a área de Data & Analytics, desenvolvendo projetos práticos e aprimorando minhas habilidades em Python, SQL, Excel e Power BI. Minha base em redes complementa esse caminho ao me ajudar a entender a origem dos dados, seu tráfego e a estrutura por trás dos sistemas, enquanto busco evoluir continuamente e transformar desafios técnicos em aprendizado e crescimento profissional.
 
 <p align="center"><i><b>"Não espere por oportunidades extraordinárias. Agarre ocasiões comuns e as torne grandes." — Orison Swett Marden</b></i></p>
 

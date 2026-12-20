@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Outfit&size=35&duration=4500&pause=1000&color=CCBCA2&center=true&vCenter=true&width=520&lines=%E2%80%A2+Data+%26+Analytics+%E2%80%A2;%E2%80%A2+Power+BI+%E2%80%A2;%E2%80%A2+Python+%E2%80%A2;%E2%80%A2+MySQL+%E2%80%A2;%E2%80%A2+Advanced+Excel+%E2%80%A2" alt="Data and Analytics, Power BI, Python, MySQL, Advanced Excel">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Outfit&size=35&duration=4500&pause=1000&color=CCBCA2&center=true&vCenter=true&width=520&lines=%E2%80%A2+Data+%26+Analytics+%E2%80%A2;%E2%80%A2+Power+BI+%E2%80%A2;%E2%80%A2+Python+%E2%80%A2;%E2%80%A2+MySQL+%E2%80%A2;%E2%80%A2+Advanced+Excel+%E2%80%A2" alt="Data and Analytics, Python, SQL, Excel, Power BI">
 </p>
 
 ---
